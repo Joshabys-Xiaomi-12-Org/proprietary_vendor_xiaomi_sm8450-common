@@ -2108,8 +2108,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libOpenCL.so",
             ],
             shared_libs: [
-                "liblog",
                 "libcutils",
+                "libvndksupport",
                 "libc++",
                 "libc",
                 "libm",
