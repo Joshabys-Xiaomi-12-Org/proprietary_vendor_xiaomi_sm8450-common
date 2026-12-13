@@ -717,7 +717,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.snapdragonServices-V2-ndk \
     vendor.qti.qspmhal-V1-ndk \
     vendor.qti.qspmhal-impl \
-    vendor.qti.qspmhal@1.0 \
     com.qualcomm.qti.dpm.api@1.0 \
     lib-imsvideocodec \
     lib-imsvt \
